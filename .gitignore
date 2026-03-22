@@ -1,0 +1,31 @@
+# Python/Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+backend/logs/
+backend/app/.env
+*.db
+*.sqlite3
+
+# Node/Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+.agents/

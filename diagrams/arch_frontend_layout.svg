@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 780 260" xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:780px;">
+      <defs>
+        <linearGradient id="gFE" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+      </defs>
+      <rect x="0" y="0" width="780" height="260" rx="12" fill="url(#gFE)" stroke="#334155" stroke-width="1.5"/>
+      <text x="390" y="26" font-family="'JetBrains Mono',monospace" font-size="13" fill="#94a3b8" text-anchor="middle">App.jsx — 赛博朋克风格主界面布局</text>
+      <line x1="20" y1="36" x2="760" y2="36" stroke="#1e40af" stroke-width="1" stroke-dasharray="4 2"/>
+
+      <!-- Left panel -->
+      <rect x="20" y="46" width="180" height="196" rx="8" fill="#0f2850" stroke="#1e40af" stroke-width="1.5"/>
+      <rect x="20" y="46" width="180" height="28" rx="8" fill="#1e40af"/>
+      <rect x="20" y="66" width="180" height="8" fill="#1e40af"/>
+      <text x="110" y="66" font-size="11.5" fill="#93c5fd" text-anchor="middle" font-family="sans-serif" font-weight="600">📊 统计面板（左侧）</text>
+      <text x="36" y="95" font-size="10.5" fill="#64748b" font-family="sans-serif">• 数据集概览</text>
+      <text x="36" y="112" font-size="10.5" fill="#64748b" font-family="sans-serif">• 描述性统计摘要</text>
+      <text x="36" y="129" font-size="10.5" fill="#64748b" font-family="sans-serif">• 相关性热力图</text>
+      <text x="36" y="146" font-size="10.5" fill="#64748b" font-family="sans-serif">• 数据质量评分</text>
+      <text x="36" y="163" font-size="10.5" fill="#64748b" font-family="sans-serif">• 缺失值分析</text>
+
+      <!-- Center panel -->
+      <rect x="212" y="46" width="354" height="196" rx="8" fill="#0f1a2e" stroke="#1e40af" stroke-width="1.5"/>
+      <rect x="212" y="46" width="354" height="28" rx="8" fill="#1e3a8a"/>
+      <rect x="212" y="66" width="354" height="8" fill="#1e3a8a"/>
+      <text x="389" y="66" font-size="11.5" fill="#bfdbfe" text-anchor="middle" font-family="sans-serif" font-weight="600">💬 对话区域（中央）</text>
+      <rect x="224" y="82" width="330" height="88" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="389" y="107" font-size="11" fill="#64748b" text-anchor="middle" font-family="sans-serif">消息历史列表</text>
+      <text x="389" y="122" font-size="10" fill="#475569" text-anchor="middle" font-family="sans-serif">用户气泡（右对齐） / 助手气泡（左对齐）</text>
+      <text x="389" y="138" font-size="10" fill="#475569" text-anchor="middle" font-family="sans-serif">Markdown 渲染 · 代码高亮</text>
+      <text x="389" y="152" font-size="10" fill="#475569" text-anchor="middle" font-family="sans-serif">流式输出支持（WebSocket）</text>
+      <rect x="224" y="180" width="330" height="40" rx="6" fill="#1e293b" stroke="#1e40af" stroke-width="1.5"/>
+      <text x="389" y="195" font-size="11" fill="#64748b" text-anchor="middle" font-family="sans-serif">📈 图表渲染区域</text>
+      <text x="389" y="212" font-size="10" fill="#475569" text-anchor="middle" font-family="sans-serif">Recharts 组件（BarChart / ScatterChart / PieChart / ComposedChart）</text>
+      <rect x="224" y="228" width="330" height="28" rx="6" fill="#1e3a8a"/>
+      <text x="389" y="246" font-size="11" fill="#93c5fd" text-anchor="middle" font-family="sans-serif">✏️ 输入框 + 发送按钮</text>
+
+      <!-- Right panel -->
+      <rect x="578" y="46" width="182" height="196" rx="8" fill="#0f2850" stroke="#1e40af" stroke-width="1.5"/>
+      <rect x="578" y="46" width="182" height="28" rx="8" fill="#1e40af"/>
+      <rect x="578" y="66" width="182" height="8" fill="#1e40af"/>
+      <text x="669" y="66" font-size="11.5" fill="#93c5fd" text-anchor="middle" font-family="sans-serif" font-weight="600">🤖 模型面板（右侧）</text>
+      <text x="594" y="95" font-size="10.5" fill="#64748b" font-family="sans-serif">• 模型性能指标</text>
+      <text x="594" y="112" font-size="10.5" fill="#64748b" font-family="sans-serif">• 混淆矩阵热力图</text>
+      <text x="594" y="129" font-size="10.5" fill="#64748b" font-family="sans-serif">• 特征重要性排行</text>
+      <text x="594" y="146" font-size="10.5" fill="#64748b" font-family="sans-serif">• 交叉验证得分</text>
+      <text x="594" y="163" font-size="10.5" fill="#64748b" font-family="sans-serif">• 单样本预测面板</text>
+    </svg>

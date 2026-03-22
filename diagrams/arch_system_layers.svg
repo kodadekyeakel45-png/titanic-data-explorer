@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 860 620" xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:860px;">
+      <defs>
+        <linearGradient id="gFront" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1a73e8"/><stop offset="100%" stop-color="#00b4d8"/></linearGradient>
+        <linearGradient id="gApi" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0f4c81"/><stop offset="100%" stop-color="#1a73e8"/></linearGradient>
+        <linearGradient id="gOrch" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient>
+        <linearGradient id="gAgent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#0ea5e9"/></linearGradient>
+        <linearGradient id="gMcp" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#10b981"/></linearGradient>
+        <linearGradient id="gInfra" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b45309"/><stop offset="100%" stop-color="#d97706"/></linearGradient>
+        <filter id="sh"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#00000022"/></filter>
+        <marker id="arr" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+          <path d="M0,0 L8,3 L0,6 Z" fill="#94a3b8"/>
+        </marker>
+      </defs>
+
+      <!-- Layer labels -->
+      <text x="16" y="50" font-family="'JetBrains Mono',monospace" font-size="10" fill="#94a3b8" transform="rotate(-90,16,50)" text-anchor="middle">前端展示层</text>
+      <text x="16" y="165" font-family="'JetBrains Mono',monospace" font-size="10" fill="#94a3b8" transform="rotate(-90,16,165)" text-anchor="middle">接入层</text>
+      <text x="16" y="310" font-family="'JetBrains Mono',monospace" font-size="10" fill="#94a3b8" transform="rotate(-90,16,310)" text-anchor="middle">编排层</text>
+      <text x="16" y="460" font-family="'JetBrains Mono',monospace" font-size="10" fill="#94a3b8" transform="rotate(-90,16,460)" text-anchor="middle">Agent 层</text>
+      <text x="16" y="545" font-family="'JetBrains Mono',monospace" font-size="10" fill="#94a3b8" transform="rotate(-90,16,545)" text-anchor="middle">MCP 工具层</text>
+      <text x="16" y="607" font-family="'JetBrains Mono',monospace" font-size="10" fill="#94a3b8" transform="rotate(-90,16,607)" text-anchor="middle">基础设施</text>
+
+      <!-- 前端展示层 -->
+      <rect x="36" y="14" width="808" height="76" rx="10" fill="url(#gFront)" filter="url(#sh)" opacity="0.93"/>
+      <text x="440" y="34" font-family="'Noto Sans SC',sans-serif" font-size="13" fill="white" text-anchor="middle" font-weight="600">前端展示层（React 19 + Recharts 3.8）</text>
+      <rect x="54" y="44" width="138" height="34" rx="6" fill="rgba(255,255,255,0.18)"/>
+      <text x="123" y="65" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">📊 统计面板</text>
+      <rect x="206" y="44" width="138" height="34" rx="6" fill="rgba(255,255,255,0.18)"/>
+      <text x="275" y="65" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">💬 对话窗口</text>
+      <rect x="358" y="44" width="200" height="34" rx="6" fill="rgba(255,255,255,0.18)"/>
+      <text x="458" y="65" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">📈 图表区域（柱/散/饼/热力图）</text>
+      <rect x="572" y="44" width="138" height="34" rx="6" fill="rgba(255,255,255,0.18)"/>
+      <text x="641" y="65" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">🤖 模型面板</text>
+      <rect x="724" y="44" width="108" height="34" rx="6" fill="rgba(255,255,255,0.18)"/>
+      <text x="778" y="65" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">🔮 预测面板</text>
+
+      <!-- Arrow 前端→接入层 -->
+      <line x1="440" y1="90" x2="440" y2="108" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="480" y="103" font-size="10" fill="#94a3b8" font-family="monospace">HTTP REST / WebSocket</text>
+
+      <!-- FastAPI 接入层 -->
+      <rect x="36" y="110" width="808" height="54" rx="10" fill="url(#gApi)" filter="url(#sh)" opacity="0.95"/>
+      <text x="200" y="131" font-family="'Noto Sans SC',sans-serif" font-size="13" fill="white" font-weight="600">FastAPI 接入层</text>
+      <text x="200" y="150" font-size="11" fill="rgba(255,255,255,0.8)" font-family="'JetBrains Mono',monospace">POST /api/v1/query   WS /api/v1/ws   GET /api/health   POST /a2a/message</text>
+
+      <!-- Arrow 接入→Orchestrator -->
+      <line x1="440" y1="164" x2="440" y2="182" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+      <!-- Orchestrator -->
+      <rect x="140" y="184" width="600" height="180" rx="12" fill="url(#gOrch)" filter="url(#sh)" opacity="0.95"/>
+      <text x="440" y="206" font-family="'Noto Sans SC',sans-serif" font-size="14" fill="white" text-anchor="middle" font-weight="700">🎯 Orchestrator Agent — 系统大脑</text>
+      <line x1="180" y1="214" x2="700" y2="214" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+      <!-- Steps grid -->
+      <rect x="158" y="220" width="192" height="28" rx="5" fill="rgba(255,255,255,0.12)"/>
+      <text x="254" y="238" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">① Query Rewrite（查询改写）</text>
+      <rect x="362" y="220" width="192" height="28" rx="5" fill="rgba(255,255,255,0.12)"/>
+      <text x="458" y="238" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">② Schema-Aware 意图识别</text>
+      <rect x="566" y="220" width="158" height="28" rx="5" fill="rgba(255,255,255,0.12)"/>
+      <text x="645" y="238" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">③ 知识库路由</text>
+      <rect x="158" y="256" width="192" height="28" rx="5" fill="rgba(255,255,255,0.12)"/>
+      <text x="254" y="274" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">④ A2A 任务分发</text>
+      <rect x="362" y="256" width="192" height="28" rx="5" fill="rgba(255,255,255,0.12)"/>
+      <text x="458" y="274" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">⑤⑥ 上下文压缩 + 回复生成</text>
+      <rect x="566" y="256" width="158" height="28" rx="5" fill="rgba(255,255,255,0.12)"/>
+      <text x="645" y="274" font-size="11.5" fill="white" text-anchor="middle" font-family="sans-serif">⑦ 结果校验（幻觉防护）</text>
+      <rect x="158" y="292" width="566" height="28" rx="5" fill="rgba(255,255,255,0.08)"/>
+      <text x="441" y="310" font-size="11" fill="rgba(255,255,255,0.75)" text-anchor="middle" font-family="sans-serif">LLM（ChatTongyi qwen-plus） · Context Engine · A2AProtocol · ResultValidator</text>
+      <text x="441" y="330" font-size="10.5" fill="rgba(255,255,255,0.55)" text-anchor="middle" font-family="'JetBrains Mono',monospace">orchestrator_agent.py — 457 行</text>
+      <line x1="180" y1="338" x2="700" y2="338" stroke="rgba(255,255,255,0.15)" stroke-width="1" stroke-dasharray="4 3"/>
+      <text x="441" y="356" font-size="10.5" fill="rgba(255,255,255,0.65)" text-anchor="middle" font-family="sans-serif">↓ A2A 消息分发至子 Agent</text>
+
+      <!-- Agents row -->
+      <line x1="234" y1="364" x2="234" y2="390" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="362" y1="364" x2="362" y2="390" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="490" y1="364" x2="490" y2="390" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="645" y1="364" x2="645" y2="390" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+      <rect x="156" y="390" width="148" height="72" rx="10" fill="url(#gAgent)" filter="url(#sh)"/>
+      <text x="230" y="414" font-size="13" fill="white" text-anchor="middle" font-family="sans-serif">📂 DataAgent</text>
+      <text x="230" y="430" font-size="10" fill="rgba(255,255,255,0.8)" text-anchor="middle" font-family="monospace">data_agent.py</text>
+      <text x="230" y="447" font-size="10" fill="rgba(255,255,255,0.7)" text-anchor="middle" font-family="sans-serif">加载/过滤/排序/清洗</text>
+      <text x="230" y="456" font-size="9.5" fill="rgba(255,255,255,0.55)" text-anchor="middle" font-family="monospace">488 行</text>
+
+      <rect x="314" y="390" width="148" height="72" rx="10" fill="url(#gAgent)" filter="url(#sh)"/>
+      <text x="388" y="414" font-size="13" fill="white" text-anchor="middle" font-family="sans-serif">📊 StatsAgent</text>
+      <text x="388" y="430" font-size="10" fill="rgba(255,255,255,0.8)" text-anchor="middle" font-family="monospace">stats_agent.py</text>
+      <text x="388" y="447" font-size="10" fill="rgba(255,255,255,0.7)" text-anchor="middle" font-family="sans-serif">统计/相关性/分组</text>
+      <text x="388" y="456" font-size="9.5" fill="rgba(255,255,255,0.55)" text-anchor="middle" font-family="monospace">268 行</text>
+
+      <rect x="472" y="390" width="148" height="72" rx="10" fill="url(#gAgent)" filter="url(#sh)"/>
+      <text x="546" y="414" font-size="13" fill="white" text-anchor="middle" font-family="sans-serif">🎨 VizAgent</text>
+      <text x="546" y="430" font-size="10" fill="rgba(255,255,255,0.8)" text-anchor="middle" font-family="monospace">viz_agent.py</text>
+      <text x="546" y="447" font-size="10" fill="rgba(255,255,255,0.7)" text-anchor="middle" font-family="sans-serif">7 种图表数据计算</text>
+      <text x="546" y="456" font-size="9.5" fill="rgba(255,255,255,0.55)" text-anchor="middle" font-family="monospace">514 行</text>
+
+      <rect x="572" y="390" width="148" height="72" rx="10" fill="url(#gAgent)" filter="url(#sh)"/>
+      <text x="646" y="414" font-size="13" fill="white" text-anchor="middle" font-family="sans-serif">🧠 ModelAgent</text>
+      <text x="646" y="430" font-size="10" fill="rgba(255,255,255,0.8)" text-anchor="middle" font-family="monospace">model_agent.py</text>
+      <text x="646" y="447" font-size="10" fill="rgba(255,255,255,0.7)" text-anchor="middle" font-family="sans-serif">训练/预测/评估/对比</text>
+      <text x="646" y="456" font-size="9.5" fill="rgba(255,255,255,0.55)" text-anchor="middle" font-family="monospace">386 行</text>
+
+      <!-- MCP 工具层 -->
+      <line x1="440" y1="462" x2="440" y2="478" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="36" y="480" width="808" height="56" rx="10" fill="url(#gMcp)" filter="url(#sh)" opacity="0.95"/>
+      <text x="440" y="500" font-family="'Noto Sans SC',sans-serif" font-size="13" fill="white" text-anchor="middle" font-weight="600">🔧 MCP 工具层</text>
+      <text x="200" y="522" font-size="11.5" fill="rgba(255,255,255,0.85)" text-anchor="middle" font-family="'JetBrains Mono',monospace">PandasMCP（7 tools）</text>
+      <text x="440" y="522" font-size="11.5" fill="rgba(255,255,255,0.85)" text-anchor="middle" font-family="'JetBrains Mono',monospace">VisualizationMCP（7 tools）</text>
+      <text x="680" y="522" font-size="11.5" fill="rgba(255,255,255,0.85)" text-anchor="middle" font-family="'JetBrains Mono',monospace">SklearnMCP（5 tools）</text>
+
+      <!-- 基础设施层 -->
+      <line x1="440" y1="536" x2="440" y2="552" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="36" y="554" width="808" height="52" rx="10" fill="url(#gInfra)" filter="url(#sh)" opacity="0.92"/>
+      <text x="440" y="574" font-family="'Noto Sans SC',sans-serif" font-size="13" fill="white" text-anchor="middle" font-weight="600">🗄️ 基础设施层</text>
+      <text x="440" y="594" font-size="11" fill="rgba(255,255,255,0.82)" text-anchor="middle" font-family="'JetBrains Mono',monospace">SessionManager（Redis / 内存双模式） · DataFrame Store · Model Store · History Store</text>
+    </svg>

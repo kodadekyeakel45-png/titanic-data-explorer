@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:720px;">
+      <defs>
+        <linearGradient id="gPipe" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient>
+        <marker id="parr" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+          <path d="M0,0 L8,3 L0,6 Z" fill="#6366f1"/>
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="720" height="520" rx="12" fill="#faf9ff" stroke="#ddd8f8" stroke-width="1.5"/>
+      <text x="360" y="28" font-family="'Noto Sans SC',sans-serif" font-size="14" fill="#4c1d95" text-anchor="middle" font-weight="700">OrchestratorAgent — 8 步处理 Pipeline</text>
+
+      <!-- Input -->
+      <rect x="230" y="40" width="260" height="36" rx="8" fill="#1a73e8"/>
+      <text x="360" y="62" font-size="12" fill="white" text-anchor="middle" font-family="sans-serif" font-weight="600">📥 用户查询输入（query + session_id + history）</text>
+      <line x1="360" y1="76" x2="360" y2="92" stroke="#6366f1" stroke-width="2" marker-end="url(#parr)"/>
+
+      <!-- Steps -->
+      <rect x="60" y="94" width="600" height="44" rx="8" fill="white" stroke="#c4b5fd" stroke-width="1.5"/>
+      <text x="130" y="114" font-size="11.5" fill="#6366f1" font-family="sans-serif" font-weight="700">Step 0</text>
+      <text x="180" y="114" font-size="11.5" fill="#374151" font-family="sans-serif">获取 Schema 上下文</text>
+      <text x="180" y="128" font-size="10" fill="#9ca3af" font-family="monospace">schema_context.get_schema_summary() → 列信息、类型、缺失率、样例值</text>
+      <line x1="360" y1="138" x2="360" y2="152" stroke="#6366f1" stroke-width="2" marker-end="url(#parr)"/>
+
+      <rect x="60" y="154" width="600" height="44" rx="8" fill="white" stroke="#c4b5fd" stroke-width="1.5"/>
+      <text x="116" y="174" font-size="11.5" fill="#6366f1" font-family="sans-serif" font-weight="700">Step ①</text>
+      <text x="180" y="174" font-size="11.5" fill="#374151" font-family="sans-serif">Query Rewrite — 查询改写</text>
+      <text x="180" y="188" font-size="10" fill="#9ca3af" font-family="monospace">query_rewriter.rewrite() → 消解指代词、补全省略成分</text>
+      <line x1="360" y1="198" x2="360" y2="212" stroke="#6366f1" stroke-width="2" marker-end="url(#parr)"/>
+
+      <rect x="60" y="214" width="600" height="44" rx="8" fill="white" stroke="#c4b5fd" stroke-width="1.5"/>
+      <text x="116" y="234" font-size="11.5" fill="#6366f1" font-family="sans-serif" font-weight="700">Step ②</text>
+      <text x="180" y="234" font-size="11.5" fill="#374151" font-family="sans-serif">Intent Classification — Schema 感知意图识别（LLM 调用 #1）</text>
+      <text x="180" y="248" font-size="10" fill="#9ca3af" font-family="monospace">输出：{primary_intent, target_agents, confidence, extracted_params}</text>
+      <line x1="360" y1="258" x2="360" y2="272" stroke="#6366f1" stroke-width="2" marker-end="url(#parr)"/>
+
+      <rect x="60" y="274" width="600" height="44" rx="8" fill="white" stroke="#c4b5fd" stroke-width="1.5"/>
+      <text x="116" y="294" font-size="11.5" fill="#6366f1" font-family="sans-serif" font-weight="700">Step ③</text>
+      <text x="180" y="294" font-size="11.5" fill="#374151" font-family="sans-serif">Knowledge Routing — 知识库路由</text>
+      <text x="180" y="308" font-size="10" fill="#9ca3af" font-family="monospace">意图权重(×2) + 关键词权重(×1.5) → Top-3 知识片段</text>
+      <line x1="360" y1="318" x2="360" y2="332" stroke="#6366f1" stroke-width="2" marker-end="url(#parr)"/>
+
+      <rect x="60" y="334" width="600" height="44" rx="8" fill="white" stroke="#c4b5fd" stroke-width="1.5"/>
+      <text x="116" y="354" font-size="11.5" fill="#6366f1" font-family="sans-serif" font-weight="700">Step ④</text>
+      <text x="180" y="354" font-size="11.5" fill="#374151" font-family="sans-serif">Task Dispatch — A2A 任务分发</text>
+      <text x="180" y="368" font-size="10" fill="#9ca3af" font-family="monospace">A2AMessage → a2a_protocol → SubAgent.process_message() → MCP 工具</text>
+      <line x1="360" y1="378" x2="360" y2="392" stroke="#6366f1" stroke-width="2" marker-end="url(#parr)"/>
+
+      <rect x="60" y="394" width="600" height="44" rx="8" fill="white" stroke="#c4b5fd" stroke-width="1.5"/>
+      <text x="104" y="414" font-size="11.5" fill="#6366f1" font-family="sans-serif" font-weight="700">Step ⑤⑥</text>
+      <text x="180" y="414" font-size="11.5" fill="#374151" font-family="sans-serif">Context Build + Response Generation（LLM 调用 #2）</text>
+      <text x="180" y="428" font-size="10" fill="#9ca3af" font-family="monospace">历史压缩 + Re-ranking + Token 预算 → 自然语言回复</text>
+      <line x1="360" y1="438" x2="360" y2="452" stroke="#6366f1" stroke-width="2" marker-end="url(#parr)"/>
+
+      <rect x="60" y="454" width="600" height="44" rx="8" fill="white" stroke="#c4b5fd" stroke-width="1.5"/>
+      <text x="116" y="474" font-size="11.5" fill="#6366f1" font-family="sans-serif" font-weight="700">Step ⑦</text>
+      <text x="180" y="474" font-size="11.5" fill="#374151" font-family="sans-serif">Result Validation — 幻觉防护校验</text>
+      <text x="180" y="488" font-size="10" fill="#9ca3af" font-family="monospace">列名幻觉检测 + 百分比范围检查 + 数值一致性校验</text>
+    </svg>
